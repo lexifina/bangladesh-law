@@ -1,12 +1,5 @@
-# Offence of abrogation, suspension, etc . of the Constitution
-[^10][7A. (1) If any person, by show of force or use of force or by any other un-constitutional means-
-(a) abrogates, repeals or suspends or attempts or conspires to abrogate, repeal or suspend this Constitution or any of its article ; or
-(b) subverts or attempts or conspires to subvert the confidence, belief or reliance of the citizens to this Constitution or any of its article,
-his such act shall be sedition and such person shall be guilty of sedition.
-(2) If any person-
-(a) abets or instigates any act mentioned in clause (1) ; or
-(b) approves, condones, supports or ratifies such act,
-his such act shall also be the same offence.
-(3) Any person alleged to have committed the offence mentioned in this article shall be sentenced with the highest punishment prescribed for other offences by the existing laws.
+# [DECLARED VOID]
+[^10][^v7][***]
 
 [^10]: Article 7A and 7B were inserted by the Constitution (Fifteenth Amendment) Act, 2011 (Act XIV of 2011), section 7.
+[^v7]: Section 7 of that Act was declared void by the High Court Division on 17 December 2024 (Writ Petitions Nos. 9935 and 12431 of 2024); the Appellate Division dismissed the appeals on 9 July 2026.

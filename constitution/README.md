@@ -47,6 +47,9 @@ Appellate Division's 2011 judgment <https://www.supremecourt.gov.bd/resources/do
 contents page of 30 July 2010 <https://web.archive.org/web/20100730133947id_/http://bdlaws.minlaw.gov.bd:80/pdf_part.php?id=367> (sha256
 `d22c8a7bc5b693acf353055b36cba9142b8d466d73df0efa5adac407b6cbcf54`); see tools/constitution/caretaker.py.
 constitution/bn/ still prints them as omitted.
+Articles 7A and 7B and clause (2) of Article 44 are printed as void in both texts, as declared by the
+High Court Division's judgment of 17 December 2024 <https://supremecourt.gov.bd/resources/documents/2990353_WPNo9935and12431of2024.pdf> (sha256
+`2652690dbbefe5066f768ed22da3754d39cdea19ef0e2bf630e236f09a1cc0a4`); see tools/constitution/void.py.
 
 ## Reproduce
 
