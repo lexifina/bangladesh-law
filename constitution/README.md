@@ -55,6 +55,8 @@ High Court Division's judgment of 17 December 2024 <https://supremecourt.gov.bd/
 
 `constitution/schedules/`: the First and Third to Seventh Schedules (and the one-line note on the omitted Second Schedule), one file each, from the PDF the site links from the Act's page (http://bdlaws.minlaw.gov.bd/act-367.html): http://bdlaws.minlaw.gov.bd/upload/act/2022-04-18-13-27-54-Scheudle__367.pdf (sha256 `671a534860d344ada60c3d31a80b88f67d56b4f9b590eba248bca8aab171982a`), retrieved 2026-12-10. Each page's footnotes are kept word for word, numbered through each file. The Fourth Schedule's marginal notes are `##` lines. See tools/constitution/schedules.py.
 
+`notes.json` lists the provisions a judgment of the Supreme Court has annulled or restored, with the words of each order; see tools/constitution/notes.py.
+
 ## Reproduce
 
     python -X utf8 tools/constitution/append.py --src DIR
