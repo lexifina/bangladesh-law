@@ -66,6 +66,10 @@ article-57.md
 article-58A.md
 article-58.md
 chapter-IIA.md
+article-58B.md
+article-58C.md
+article-58D.md
+article-58E.md
 article-59.md
 article-60.md
 article-61.md

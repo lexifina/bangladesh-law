@@ -4,7 +4,7 @@ The Constitution of the People's Republic of Bangladesh (গণপ্রজা�
 Bangladesh site of the Legislative and Parliamentary Affairs Division (http://bdlaws.minlaw.gov.bd) publishes it: the current text,
 as amended to The Constitution (Seventeenth Amendment) Act, 2018 (সংবিধান (সপ্তদশ সংশোধন) আইন, ২০১৮ (২০১৮ সনের ২৯ নং আইন)), the latest amending Act its footnotes name.
 
-- `constitution/`: the English text, one file per Article (171 files with title.md; `index.txt` gives the
+- `constitution/`: the English text, one file per Article (175 files with title.md; `index.txt` gives the
   order).
 - `constitution/bn/`: the Bengali text, with the same file names (171 files with title.md). Under the
   proviso to Article 153(3), where the two texts conflict, the Bengali text prevails.
@@ -40,7 +40,13 @@ these judgments of the Supreme Court:
   7A, 7B and 44(2) as that Act made them held void (High Court Division, 17 December 2024; appeals dismissed by
   the Appellate Division on 9 July 2026).
 
-The files follow the site.
+The files follow the site, except Article 58A and Chapter IIA (Articles 58B to 58E), restored in the
+English text from the Constitution (Thirteenth Amendment) Act, 1996 as set out word for word in the
+Appellate Division's 2011 judgment <https://www.supremecourt.gov.bd/resources/documents/526214_13thAmet.pdf> (sha256
+`cc1aa3e8f5f3838b5b2cd1757690b3ad6e798e6b23faa21278fffcf49566a2f6`), with the headings of the site's
+contents page of 30 July 2010 <https://web.archive.org/web/20100730133947id_/http://bdlaws.minlaw.gov.bd:80/pdf_part.php?id=367> (sha256
+`d22c8a7bc5b693acf353055b36cba9142b8d466d73df0efa5adac407b6cbcf54`); see tools/constitution/caretaker.py.
+constitution/bn/ still prints them as omitted.
 
 ## Reproduce
 

@@ -1,0 +1,3 @@
+# Functions of Non-Party Care taker Government
+58D. (1) The Non-Party Care-taker Government shall discharge its functions as an interim government and shall carry on the routine functions of such government with the aid and assistance of persons in the services of the Republic; and, except in the case of necessity for the discharge of such functions it shall not make any policy decision.
+(2) The Non-Party Care-taker Government shall give to the Election Commission all possible aid and assistance that may be required for holding the general election of members of Parliament peacefully, fairly and impartially.
