@@ -9,11 +9,11 @@ The law of Bangladesh in git: one file per section or Article, one paragraph per
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Bangladesh's national law, which global-law reads at `bangladesh/national/acts/`.
 
-**What is in it now:** the Constitution and 589 laws in force that the official Laws of Bangladesh site publishes in English (347 Acts, 138 Ordinances, 67 President's Orders and 37 Regulations), in 13,576 section and Article files, with the site's 6,234 amendment footnotes kept word for word and listed in [`data/amendments.csv`](data/amendments.csv). [`laws.csv`](laws.csv) lists every law with its number, date and folder.
+**What is in it now:** the Constitution and 1151 laws in force that the official Laws of Bangladesh site publishes, 589 in English and 562 in Bengali (Acts, Ordinances, President's Orders and Regulations), in section and Article files, with the site's 6,234 amendment footnotes kept word for word and listed in [`data/amendments.csv`](data/amendments.csv). [`laws.csv`](laws.csv) lists every law with its number, date and folder.
 
 Each law is in `<kind>/<year>/<number>/`, one file per section (`act/1860/45/section-302.md` is section 302 of the Penal Code, Act No. XLV of 1860); the Constitution is `constitution/`, one file per Article. Laws of a provincial legislature before 1971 carry it in front of the kind (`bengal-act`, `east-pakistan-ordinance`).
 
-The text is in English, as the site publishes it. Under Article 153 of the Constitution, the Bengali text prevails where the two differ.
+The text is in English for 589 laws and in Bengali for 562 (each of those carries `Language: bn`), as the site publishes it. Under Article 153 of the Constitution, the Bengali text prevails where the two differ.
 
 ## Questions as git commands
 
@@ -63,7 +63,7 @@ Every law-text commit is credited to the publisher, `Laws of Bangladesh (Legisla
 ## What it does not show
 
 - **Any text before 2026-10-28.** The site keeps no earlier versions.
-- **The 760 laws in force that the site has only in Bengali** (almost every law made since 1987), listed in [`data/bengali-only.csv`](data/bengali-only.csv); their texts are on the `bengali` branch, not on `main`.
+- **Laws held for want of an in-force day**: 457 laws (no date printed under the title, or a commencement the Act leaves to a later notification) are listed with the reason in [`data/held-dating.tsv`](data/held-dating.tsv); the Bengali ones among them are not on `main`. The first 590 commits were dated by the retrieval day; each carries a later `Kind: correction` commit giving its in-force day, or is in that list.
 - **The 333 laws** of the site's 1,685-law index **marked repealed** ([`data/repealed.csv`](data/repealed.csv)).
 - **Rules, regulations made under Acts, notifications and SROs**: the site publishes the laws themselves.
 - **Pictures and table layout**: pictures are marked `[image]` and table cells joined with ` | `.
