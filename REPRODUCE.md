@@ -59,4 +59,4 @@ Results of `check_repo.py` on the previous build from the same retrieved pages: 
 
 ## What AI did and did not do
 
-The scripts, documentation and checks were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`), following Lexifina's shared rules for these repositories. No AI model wrote or changed any legal text, and no model runs during parsing, building or checking. The text is the publisher's, read from its pages and split by fixed rules. The English renderings of the Copyright Act, 2023 in SOURCES.md are working translations for that note only.
+The scripts, documentation and checks were written by an AI model, following Lexifina's shared rules for these repositories. No AI model wrote or changed any legal text, and no model runs during parsing, building or checking. The text is the publisher's, read from its pages and split by fixed rules. The English renderings of the Copyright Act, 2023 in SOURCES.md are working translations for that note only.
